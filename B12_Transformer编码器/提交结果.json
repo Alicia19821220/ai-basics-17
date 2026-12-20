@@ -1,0 +1,19 @@
+{
+  "id": "ba8d53e1-c760-4350-b0d4-3e8f4d4b0eaa",
+  "questionId": "V3-261012-B12",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 90.51315789473684,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "test_accuracy": 90.5132,
+      "vocab_size": 42254
+    },
+    "cleanupStatus": "cleaned"
+  }
+}

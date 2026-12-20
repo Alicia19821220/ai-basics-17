@@ -1,0 +1,28 @@
+{
+  "id": "332c255a-e900-4db8-af44-9e71850bcdff",
+  "questionId": "V3-261012-B15",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 99.05,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "baseline_accuracy": 99.5,
+      "augmented_accuracy": 98.6,
+      "difference": -0.9,
+      "augment_transform_contract.present": 1,
+      "augment_transform_contract.callable": 1,
+      "augment_transform_contract.output_shape.0": 1,
+      "augment_transform_contract.output_shape.1": 28,
+      "augment_transform_contract.output_shape.2": 28,
+      "augment_transform_contract.ok": 1,
+      "normalize.0": 0.1307,
+      "normalize.1": 0.3081
+    },
+    "cleanupStatus": "cleaned"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "f0eec77e-63f2-4c47-bd54-2f1475339ef0",
+  "questionId": "V3-261012-B16",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 97.45,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "per_model_accuracy.LeNet": 96.45,
+      "per_model_accuracy.AlexNetMini": 98.1,
+      "per_model_accuracy.VGGNetMini": 97.8,
+      "mean_accuracy": 97.45,
+      "normalize.0": 0.1307,
+      "normalize.1": 0.3081
+    },
+    "cleanupStatus": "cleaned"
+  }
+}

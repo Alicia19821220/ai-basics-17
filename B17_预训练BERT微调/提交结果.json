@@ -1,0 +1,22 @@
+﻿{
+    "id":  "e900129f-9f74-42a5-aeff-2198a02c5989",
+    "questionId":  "V3-261012-B17",
+    "questionVersion":  2,
+    "userId":  "5689eb47-796c-42cf-b394-f2f89b492d72",
+    "category":  "basic",
+    "role":  null,
+    "status":  "completed",
+    "score":  91.30859375,
+    "result":  {
+                   "publicMessage":  "基础实验推理评测完成",
+                   "maxScore":  100,
+                   "metrics":  {
+                                   "test_accuracy":  91.3086,
+                                   "evaluated_samples":  1024,
+                                   "full_test_samples":  7600,
+                                   "sampling_seed":  42,
+                                   "n_test":  1024
+                               },
+                   "cleanupStatus":  "cleaned"
+               }
+}

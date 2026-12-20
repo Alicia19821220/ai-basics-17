@@ -1,0 +1,38 @@
+{
+  "id": "507b8674-60ab-4db4-b0cf-c25458e49aaf",
+  "questionId": "V3-261012-B02",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "checks_passed": 8,
+      "checks_total": 8,
+      "per_activation.Sigmoid.max_err_f": 0,
+      "per_activation.Sigmoid.max_err_g": 0,
+      "per_activation.Sigmoid.pass_f": 1,
+      "per_activation.Sigmoid.pass_g": 1,
+      "per_activation.Tanh.max_err_f": 0,
+      "per_activation.Tanh.max_err_g": 0,
+      "per_activation.Tanh.pass_f": 1,
+      "per_activation.Tanh.pass_g": 1,
+      "per_activation.ReLU.max_err_f": 0,
+      "per_activation.ReLU.max_err_g": 0,
+      "per_activation.ReLU.pass_f": 1,
+      "per_activation.ReLU.pass_g": 1,
+      "per_activation.LeakyReLU.max_err_f": 0,
+      "per_activation.LeakyReLU.max_err_g": 0,
+      "per_activation.LeakyReLU.pass_f": 1,
+      "per_activation.LeakyReLU.pass_g": 1,
+      "tolerance": 0.0001
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "createdAt": "2026-12-17T08:47:06.215Z",
+  "updatedAt": "2026-12-17T08:47:20.525Z"
+}

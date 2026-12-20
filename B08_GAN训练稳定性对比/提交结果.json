@@ -1,0 +1,34 @@
+{
+  "id": "9400f8fb-62d7-4e85-837f-04e298c8eca5",
+  "questionId": "V3-261012-B08",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 52.0593418677648,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "per_method.Vanilla.teacher_D_confidence": 0.5169,
+      "per_method.Vanilla.student_D_balanced_accuracy": 0.625,
+      "per_method.Vanilla.diversity_proxy": 0.3783,
+      "per_method.Vanilla.quality": 0.5216,
+      "per_method.Label_Smoothing.teacher_D_confidence": 0.5251,
+      "per_method.Label_Smoothing.student_D_balanced_accuracy": 0.6367,
+      "per_method.Label_Smoothing.diversity_proxy": 0.3729,
+      "per_method.Label_Smoothing.quality": 0.5281,
+      "per_method.Gradient_Penalty.teacher_D_confidence": 0.4897,
+      "per_method.Gradient_Penalty.student_D_balanced_accuracy": 0.6445,
+      "per_method.Gradient_Penalty.diversity_proxy": 0.369,
+      "per_method.Gradient_Penalty.quality": 0.512,
+      "mean_quality": 0.5206,
+      "gradient_penalty_ok": 1,
+      "gradient_penalty_value": 0.667285
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "createdAt": "2026-12-17T10:59:34.748Z",
+  "updatedAt": "2026-12-17T10:59:49.962Z"
+}

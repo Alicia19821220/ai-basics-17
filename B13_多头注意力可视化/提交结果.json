@@ -1,0 +1,31 @@
+{
+  "id": "b71c13b6-a803-4f33-9a5f-738aa519d8ea",
+  "questionId": "V3-261012-B13",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "checks.output_shape": 1,
+      "checks.output_match": 1,
+      "checks.attention_shape": 1,
+      "checks.attention_match": 1,
+      "checks.row_sum": 1,
+      "checks_passed": 5,
+      "checks_total": 5,
+      "output_shape.0": 1,
+      "output_shape.1": 10,
+      "output_shape.2": 128,
+      "attention_shape.0": 1,
+      "attention_shape.1": 4,
+      "attention_shape.2": 10,
+      "attention_shape.3": 10
+    },
+    "cleanupStatus": "cleaned"
+  }
+}

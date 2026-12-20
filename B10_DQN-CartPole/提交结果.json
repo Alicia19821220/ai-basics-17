@@ -1,0 +1,20 @@
+{
+  "id": "e83ea184-e27c-4880-87ee-2902fbf15227",
+  "questionId": "V3-261012-B10",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "mean_reward": 500,
+      "episodes": 20,
+      "max_reward": 500
+    },
+    "cleanupStatus": "cleaned"
+  }
+}

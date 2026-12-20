@@ -1,0 +1,24 @@
+{
+  "id": "dd1be435-4563-41e6-96b7-6a9a4b95fcdd",
+  "questionId": "V3-261012-B04",
+  "questionVersion": 2,
+  "userId": "5689eb47-796c-42cf-b394-f2f89b492d72",
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "n_images": 10,
+      "run_inference_agreement": 1,
+      "filter_predictions_agreement": 1,
+      "reference_detections": 118,
+      "threshold": 0.5
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "createdAt": "2026-12-17T08:53:02.627Z",
+  "updatedAt": "2026-12-17T08:55:28.240Z"
+}

@@ -1,0 +1,15 @@
+# Tested with Python 3.14.2 / torch 2.14.1+cpu (see README)
+torch>=2.5
+torchvision>=0.20
+numpy>=1.26
+pandas>=1.5
+matplotlib>=3.6
+scikit-learn>=1.6
+Pillow>=9.0
+networkx>=3.0
+transformers>=4.40
+tokenizers>=0.22
+safetensors>=0.4
+huggingface_hub>=0.34
+gymnasium>=0.29
+tensorboard>=2.14
